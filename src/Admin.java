@@ -17,5 +17,9 @@ public class Admin extends Person{
         System.out.println(assets);
     }
 
+    public int pay(int digitalAssets) {
+
+    }
+
 
 }

@@ -10,7 +10,7 @@ public class User extends Person{
         this.userAssets = userAssets;
     }
 
-    public void print() {
-        System.out.println(userAssets);
-    }
+    public void print() { System.out.println(userAssets);}
+
+
 }
