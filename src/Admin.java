@@ -17,9 +17,21 @@ public class Admin extends Person{
         System.out.println(assets);
     }
 
-    public int pay(int digitalAssets) {
 
+    public int getDigitalAssets()
+    {
+        return digitalAssets;
     }
 
+    public void getAssetsBack(int assetsback) {
+        assets += assetsback;
+    }
+
+    public boolean checkdigitalAssets() {
+        if(digitalAssets > 0)
+            return true;
+        else
+            return false;
+    }
 
 }
