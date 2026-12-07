@@ -34,8 +34,31 @@ public class User extends Person{
         }
     }
 
-    public void payAssets(int pay)
+    public boolean checkUserAssets(int reserve)
     {
+        if( reserve > 0 && userAssets >= reserve)
+            return true;
+        else
+            return false;
+    }
 
+    public void decreaseUserAssets(int reserve)
+    {
+        userAssets -= reserve;
+        System.out.println("현재 보유 자산은" + userAssets + "입니다");
+    }
+
+    public void returnAssets(Admin admin, int assets)
+    {
+        if( checkUserAssets(assets) == true)
+        {
+            admin.getAssetsBack(assets);
+            decreaseUserAssets(assets);
+            System.out.println("반환이 완료되었습니다.");
+        }
+        else
+        {
+            System.out.println("반환이 거부되었습니다.");
+        }
     }
 }
