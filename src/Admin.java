@@ -42,7 +42,7 @@ public class Admin extends Person{
     public void paymentAssets(int assets)
     {
         digitalAssets -= assets;
-        System.out.println("현재 보유 자산은" + digitalAssets + "입니다");
+        System.out.println("[관리자] 현재 보유 자산은 " + digitalAssets + "입니다");
     }
 
     public int paymentCheck(User user, int assets)
